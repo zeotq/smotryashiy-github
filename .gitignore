@@ -6,3 +6,6 @@
 
 .DS_Store
 Thumbs.db
+
+visitors.json
+visitors.json.tmp
